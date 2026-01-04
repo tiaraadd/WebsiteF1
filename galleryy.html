@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Formula 1</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #121212;
+      color: white;
+      margin: 0;
+    }
+
+    .navbar {
+      background-color: #e10600;
+    }
+
+    .page-title {
+      text-align: center;
+      padding: 50px 0;
+      background: linear-gradient(to right, #000, #e10600);
+    }
+
+    .gallery-card {
+      background: #1c1c1c;
+      border-radius: 14px;
+      overflow: hidden;
+      transition: 0.3s;
+    }
+
+    .gallery-card:hover {
+      transform: scale(1.05);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .gallery-text {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .gallery-text h5 {
+      color: #e10600;
+      margin-bottom: 5px;
+    }
+
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 12px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">FORMULA 1</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="teams.html">Teams</a></li>
+        <li class="nav-item"><a class="nav-link active" href="galleryy.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="formm.html">Form</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- TITLE -->
+<section class="page-title">
+  <h1 class="fw-bold">F1 Gallery</h1>
+</section>
+
+<!-- GALLERY -->
+<div class="container my-5">
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="gallery-card">
+        <img src="gambar/Ferari.png" alt="">
+        <div class="gallery-text">
+          <h5>F1 Car</h5>
+          <p>Mobil F1 dengan aerodinamika tinggi.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="gallery-card">
+        <img src="gambar/driver.jpg" alt="">
+        <div class="gallery-text">
+          <h5>Driver</h5>
+          <p>Pembalap bersaing dalam kecepatan ekstrem.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="gallery-card">
+        <img src="gambar/pitstop.jpg" alt="">
+        <div class="gallery-text">
+          <h5>Pit Stop</h5>
+          <p>Strategi cepat menentukan kemenangan.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="gallery-card">
+        <img src="gambar/circuit.jpg" alt="">
+        <div class="gallery-text">
+          <h5>Circuit</h5>
+          <p>Sirkuit ikonik Formula 1 dunia.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="gallery-card">
+        <img src="gambar/fans.jpg" alt="">
+        <div class="gallery-text">
+          <h5>Fans</h5>
+          <p>Dukungan fans dari seluruh dunia.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="gallery-card">
+        <img src="gambar/podium.jpg" alt="">
+        <div class="gallery-text">
+          <h5>Podium</h5>
+          <p>Momen kemenangan pembalap.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  &copy; CopyRight - Tiara Zahwa Devina [251011700136] 01SIFP002
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
